@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "Safaiii",
+    "slug": "Safaiii",
+    "main": "index.js",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "safaiii",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "runtimeVersion": "exposdk:49.0.0",
+    "jsEngine": "hermes",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F4FAFF",
+      "dark": {
+        "image": "./assets/splash-dark.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#0A2E36"
+      }
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.safaiii",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to find nearby car wash service centers",
+        "NSPhotoLibraryUsageDescription": "Allow Safaiii to access your photos to upload service certifications",
+        "NSPhotoLibraryAddUsageDescription": "Allow Safaiii to save images to your photo library"
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A2E36"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "com.yourcompany.safaiii",
+      "versionCode": 1,
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Safaiii to use your location to find nearby service centers"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Safaiii to access your photos to upload service certifications",
+          "cameraPermission": "Allow Safaiii to access your camera to take photos of certifications"
+        }
+      ],
+      "expo-font"
+    ],
+    "platforms": ["ios", "android"],
+    "notification": {
+      "icon": "./assets/notification-icon.png",
+      "color": "#0A2E36"
+    }
+  }
+}
