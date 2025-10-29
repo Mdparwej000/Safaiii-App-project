@@ -1356,7 +1356,7 @@ const styles = StyleSheet.create({
   },
   welcomeTitle:{
   fontSize:18,
-  fontWeight:800
+  fontWeight:'800'
 
   },
   toolsContainer: {

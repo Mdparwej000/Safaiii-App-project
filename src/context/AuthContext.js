@@ -7,15 +7,15 @@ export const AuthProvider = ({ children }) => {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [user, setUser] = useState(null);
 
-  const login = (userData) => {
-    const completeUser = {
-      ...userData,
-      isProvider: false,
-      providerDetails: null,
-      avatar: userData.avatar || null
-    };
-    setUser(completeUser);
-    setIsAuthenticated(true);
+    const login = (userData) => {
+      const completeUser = {
+        ...userData,
+        isProvider: false,
+        providerDetails: null,
+        avatar: userData.avatar || null
+      };
+      setUser(completeUser);
+      setIsAuthenticated(true);
   };
 
   const logout = () => {

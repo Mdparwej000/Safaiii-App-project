@@ -345,7 +345,7 @@ const SecuritySettingsScreen = ({ navigation }) => {
                 activeOpacity={0.8}
               >
                 <View style={[styles.privacyIcon, { backgroundColor: COLORS.secondary }]}>
-                  <MaterialCommunityIcons name="location" size={20} color={COLORS.white} />
+                  <MaterialCommunityIcons name="map-marker" size={20} color={COLORS.white} />
                 </View>
                 <View style={styles.privacyTextContainer}>
                   <Text style={styles.privacyTitle}>Location services</Text>

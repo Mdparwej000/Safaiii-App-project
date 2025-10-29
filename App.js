@@ -8,6 +8,7 @@ import { AuthProvider } from './src/context/AuthContext';
 
 // Screens
 import HomeScreen from './src/screens/HomeScreen';
+import NotificationScreen from './src/screens/NotificationScreen';
 import BookingScreen from './src/screens/BookingScreen';
 import HistoryScreen from './src/screens/HistoryScreen';
 import ProfileScreen from './src/screens/ProfileScreen';
@@ -37,6 +38,7 @@ const ServiceFlowStack = () => (
     }}
   >
     <Stack.Screen name="HomeMain" component={HomeScreen} />
+    <Stack.Screen name="Notifications" component={NotificationScreen} />
     <Stack.Screen name="ServiceCenters" component={ServiceCentersScreen} />
     <Stack.Screen name="TimeSlots" component={TimeSlotsScreen} />
     <Stack.Screen name="Confirmation" component={ConfirmationScreen} />

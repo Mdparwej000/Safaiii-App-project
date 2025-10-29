@@ -1,9 +1,9 @@
-// src/navigation/BookingStack.js
-import { createStackNavigator } from '@react-navigation/stack';
+import React from 'react';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import BookingScreen from '../screens/BookingScreen';
 import BookingDetailsScreen from '../screens/BookingDetailsScreen';
 
-const Stack = createStackNavigator();
+const Stack = createNativeStackNavigator();
 
 const BookingStack = () => (
   <Stack.Navigator screenOptions={{ headerShown: false }}>

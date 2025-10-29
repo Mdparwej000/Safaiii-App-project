@@ -1,22 +1,20 @@
 {
   "expo": {
     "name": "Safaiii",
-    "slug": "Safaiii",
-    "main": "index.js",
-    "version": "1.0.0",
+  "slug": "Safaiii",
+  "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "safaiii",
     "userInterfaceStyle": "automatic",
-    "icon": "./assets/icon.png",
+  "icon": "./src/assets/icon.png",
     "runtimeVersion": "exposdk:49.0.0",
-    "jsEngine": "hermes",
-    "newArchEnabled": true,
+  "jsEngine": "hermes",
     "splash": {
-      "image": "./assets/splash.png",
+  "image": "./src/assets/splash-dark.png",
       "resizeMode": "contain",
       "backgroundColor": "#F4FAFF",
       "dark": {
-        "image": "./assets/splash-dark.png",
+  "image": "./src/assets/splash-dark.png",
         "resizeMode": "contain",
         "backgroundColor": "#0A2E36"
       }
@@ -35,8 +33,8 @@
       }
     },
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+    "adaptiveIcon": {
+  "foregroundImage": "./src/assets/icon.png",
         "backgroundColor": "#0A2E36"
       },
       "permissions": [
@@ -62,12 +60,11 @@
           "photosPermission": "Allow Safaiii to access your photos to upload service certifications",
           "cameraPermission": "Allow Safaiii to access your camera to take photos of certifications"
         }
-      ],
-      "expo-font"
+      ]
     ],
     "platforms": ["ios", "android"],
     "notification": {
-      "icon": "./assets/notification-icon.png",
+      "icon": "./src/assets/icon.png",
       "color": "#0A2E36"
     }
   }

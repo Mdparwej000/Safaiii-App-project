@@ -167,10 +167,7 @@ export default function LoginScreen({ navigation }) {
         washesCompleted: 0
       });
 
-      navigation.reset({
-        index: 0,
-        routes: [{ name: 'Main' }],
-      });
+        navigation.replace('Main');
     }
   };
 
